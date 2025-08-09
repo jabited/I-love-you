@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>For My Love 💖</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@400;700&display=swap');
+
+  body {
+    margin: 0;
+    background: #fff8f0;
+    font-family: 'Montserrat', sans-serif;
+    color: #5a3e36;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+  }
+
+  h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #d95d39;
+    margin-bottom: 0.2rem;
+  }
+
+  .subtitle {
+    font-style: italic;
+    color: #a9785b;
+    margin-bottom: 2rem;
+  }
+
+  .message-box {
+    max-width: 600px;
+    background: #fff3e6;
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgba(217, 93, 57, 0.25);
+    padding: 2rem 3rem;
+    line-height: 1.6;
+    font-size: 1.1rem;
+  }
+
+  .highlight {
+    color: #d95d39;
+    font-weight: 700;
+  }
+
+  .footer {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #a9785b;
+  }
+
+  .icons {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.8rem;
+  }
+
+  .icons img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .random-fact {
+    margin-top: 2rem;
+    background: #f7e8de;
+    padding: 1.2rem 1.5rem;
+    border-radius: 15px;
+    max-width: 600px;
+    font-style: italic;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 10px rgba(217, 93, 57, 0.15);
+  }
+
+  .gallery {
+    margin-top: 3rem;
+    max-width: 700px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+    gap: 1rem;
+  }
+
+  .gallery img {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(217, 93, 57, 0.2);
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+  }
+</style>
+</head>
+<body>
+  <h1>Welcome to Your Happy Place</h1>
+  <div class="subtitle">🌸🐹🍰 Just for You</div>
+
+  <div class="message-box">
+    Hey Love,<br /><br />
+    If this little corner of the internet could smile, it would be because <span class="highlight">you’re here.</span> You — my smart, funny, sometimes moody, endlessly curious foodie who brightens every day with your laughter and those random facts that make me go “Wow, how do you even know that?!”<br /><br />
+    You’re like a rare flower — beautiful, unique, and always growing. And just like your favorite hamsters, you’re full of life, little quirks, and that unstoppable energy that makes everything better.<br /><br />
+    I love how you care for animals, how your eyes light up when you talk about them, and how you can find joy in the smallest things.<br /><br />
+    This website is a tiny tribute to you, a place where your favorite things — from flowers to hamsters, delicious treats to surprising facts — all come together to celebrate the amazing person you are. Because you deserve to feel special every day.<br /><br />
+    So here’s to you, my love — the brightest part of my world. Keep being wonderfully you.<br /><br />
+    Always yours,<br />
+    <strong>Haytham</strong>
+  </div>
+
+  <div class="random-fact" id="randomFact">
+    Loading a fun fact for you...
+  </div>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=400&q=80" alt="Cute Hamster" />
+    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=400&q=80" alt="Flowers" />
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80" alt="Delicious Cake" />
+    <img src="https://images.unsplash.com/photo-1535914254981-b5012eebbd15?auto=format&fit=crop&w=400&q=80" alt="Hamster Running" />
+    <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=400&q=80" alt="Flowers Close-up" />
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" alt="Foodie Dessert" />
+  </div>
+
+  <div class="footer">
+    Made with ❤️ just for you.
+  </div>
+
+<script>
+  const facts = [
+    "Did you know? Hamsters can run up to 8 miles in one night on their wheels!",
+    "Fun fact: The world’s most expensive cake costs over $75,000!",
+    "Random fact: Flowers can communicate with each other using scents and colors.",
+    "Did you know? Hamsters have cheek pouches that can expand to the size of their bodies!",
+    "Foodie fact: Dark chocolate has antioxidants that are great for your heart.",
+    "Fun fact: Some flowers only bloom at night to attract specific pollinators.",
+    "Random fact: Hamsters are nocturnal, meaning they’re most active at night.",
+  ];
+
+  function showRandomFact() {
+    const factEl = document.getElementById('randomFact');
+    const randomIndex = Math.floor(Math.random() * facts.length);
+    factEl.textContent = facts[randomIndex];
+  }
+
+  // Show a random fact when page loads
+  window.onload = showRandomFact;
+</script>
+</body>
+</html>
